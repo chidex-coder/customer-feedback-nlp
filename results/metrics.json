@@ -1,0 +1,40 @@
+{
+  "1. TF-IDF + logistic regression": {
+    "macro_f1": 0.9091186738072449,
+    "accuracy": 0.9090909090909091,
+    "train_seconds": 6.9,
+    "trainable_params": 1688841,
+    "latency_ms": 1.6105625001046064
+  },
+  "2. Frozen MiniLM + logistic head": {
+    "macro_f1": 0.9238561506500413,
+    "accuracy": 0.924025974025974,
+    "train_seconds": 2.7,
+    "trainable_params": 29568,
+    "encode_seconds": 6.5,
+    "latency_ms": 31.235958000138453
+  },
+  "2b. Frozen MiniLM + kNN (no training)": {
+    "macro_f1": 0.91564986703382,
+    "accuracy": 0.9159090909090909,
+    "train_seconds": 0.0,
+    "trainable_params": 0,
+    "latency_ms": 31.235958000138453
+  },
+  "3. distilroberta + LoRA": {
+    "macro_f1": 0.9296462164419503,
+    "accuracy": 0.9298701298701298,
+    "train_seconds": 397.1,
+    "trainable_params": 797261,
+    "total_params": 82974874,
+    "latency_ms": 14.35172899994086
+  },
+  "4. distilroberta, full fine-tune": {
+    "macro_f1": 0.9289356189854923,
+    "accuracy": 0.9288961038961039,
+    "train_seconds": 1180.9,
+    "trainable_params": 82177613,
+    "total_params": 82177613,
+    "latency_ms": 13.3042080000223
+  }
+}
